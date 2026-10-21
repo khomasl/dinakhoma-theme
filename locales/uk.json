@@ -808,10 +808,10 @@
           "one": "Ваше замовлення покривається вашою подарунковою карткою.",
           "other": "Ваше замовлення покривається вашими подарунковими картками."
         },
-        "offsite_gateway_redirect_hint": "Після натискання кнопки «%{button_label}» вас буде перенаправлено на сторінку %{gateway_label} для безпечного завершення покупки.",
+        "offsite_gateway_redirect_hint": "Після натискання кнопки «%{button_label}» вас буде перенаправлено на сторінку %{gateway_label} для безпечного завершення покупки. Жодних комісій.",
         "offsite_gateway_review_page_redirect_hint": "Після перевірки вашого замовлення вас буде перенаправлено на %{gateway_label} для безпечного завершення покупки.",
         "offsite_gateway_redirect_hint_multi_currency_html": "%{gateway_label} всього %{total_shop_price}",
-        "offsite_gateway_redirect_hint_no_button_label": "Після продовження вас буде перенаправлено на %{gateway_label} для безпечного завершення покупки.",
+        "offsite_gateway_redirect_hint_no_button_label": "Після продовження вас буде перенаправлено на %{gateway_label} для безпечного завершення покупки. Жодних комісій.",
         "receiver_payment_experience_hint": "Після оформлення замовлення ви отримаєте платіжні реквізити. Здійсніть оплату в Multibanco або онлайн протягом %{due_days} днів.",
         "billing_address_title": "Платіжна адреса",
         "billing_address_description": "Виберіть адресу, яка відповідає вашій картці або способу оплати.",
