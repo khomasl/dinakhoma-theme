@@ -18,8 +18,8 @@
           "type": "_announcement",
           "name": "t:names.announcement",
           "settings": {
-            "text": "<strong>Листочки</strong>",
-            "link": "shopify://collections/leaves",
+            "text": "<strong>Брелки</strong>",
+            "link": "shopify://collections/keychains",
             "font": "var(--font-body--family)",
             "font_size": "1rem",
             "weight": "",
@@ -32,8 +32,8 @@
           "type": "_announcement",
           "name": "t:names.announcement",
           "settings": {
-            "text": "<strong>Барви золотої осені!</strong>",
-            "link": "shopify://collections/autumn",
+            "text": "<strong>Зимовий настрій!</strong>",
+            "link": "shopify://collections/winter",
             "font": "var(--font-body--family)",
             "font_size": "1rem",
             "weight": "",
