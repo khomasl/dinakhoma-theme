@@ -157,12 +157,14 @@
       "settings": {
         "collection_list": [
           "all",
+          "козочки",
+          "keychains",
           "necklaces",
+          "winter",
           "canning",
           "sets",
           "horses",
           "spring",
-          "keychains",
           "earrings",
           "brooches",
           "bracelets",
@@ -187,12 +189,10 @@
           "petrikivka-painting",
           "summer",
           "autumn",
-          "winter",
           "souvenirs",
           "gift-cards",
           "chokers",
-          "vegetables",
-          "козочки"
+          "vegetables"
         ],
         "layout_type": "grid",
         "carousel_on_mobile": false,
