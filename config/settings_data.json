@@ -130,6 +130,11 @@
         "settings": {
           "themeInfo": "{{ theme.id }}"
         }
+      },
+      "6768521523749868285": {
+        "type": "shopify://apps/instant-product-options/blocks/option-studio-loader/019e29d6-f043-78d7-93a3-81ad4e450d5a",
+        "disabled": false,
+        "settings": {}
       }
     },
     "color_schemes": {
