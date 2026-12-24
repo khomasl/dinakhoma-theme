@@ -123,6 +123,13 @@
         "type": "shopify://apps/easyflow/blocks/app-embed/83d04f43-e63e-4a8d-82b9-e4f0b41ef22f",
         "disabled": false,
         "settings": {}
+      },
+      "3720565183479497137": {
+        "type": "shopify://apps/globo-product-options/blocks/app-embed-block/fdc9fad5-1a0f-4bd4-9c8a-1af6a6eef6b8",
+        "disabled": false,
+        "settings": {
+          "themeInfo": "{{ theme.id }}"
+        }
       }
     },
     "color_schemes": {
